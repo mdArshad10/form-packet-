@@ -1,0 +1,22 @@
+brand:
+  name: FormPack
+  slug: formpack
+  url: https://www.formpack.online
+  category: Browser-based file preparation tools for exam and application uploads
+  depth: lite
+  services:
+    - Compress photos to an exact file-size range
+    - Compress PDFs to a target file-size range
+    - Combine multiple images into one PDF
+    - Resize and prepare application images
+  business_type: software
+  source: User-provided URL; product brief and local site copy read 2026-11-30. Live site fetch unavailable.
+  files:
+    - voice-profile.md
+    - positioning.md
+    - audience.md
+    - competitors.md
+    - stack.md
+    - assets.md
+    - learnings.md
+    - preferences.md

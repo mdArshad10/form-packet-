@@ -150,12 +150,12 @@ function sourcesHtml(sources?: SourceLink[]) {
 }
 
 function staticHeader() {
-  return `<header class="site-header"><div class="shell-width header-inner"><a class="wordmark" href="/" aria-label="FormPack home"><span class="wordmark-mark" aria-hidden="true">FP</span><span>FormPack</span></a><nav class="desktop-nav" aria-label="Primary navigation"><a href="/quick-tools">Compress files</a><a href="/presets">Exam presets</a><a href="/prepare">Prepare a pack</a><a href="/guides">Guides</a></nav></div></header>`
+  return `<header class="site-header"><div class="shell-width header-inner"><a class="wordmark" href="/" aria-label="FormPack home"><span class="wordmark-mark" aria-hidden="true">FP</span><span>FormPack</span></a><nav class="desktop-nav" aria-label="Primary navigation"><a href="/quick-tools">Compress files</a><a href="/prepare">Prepare a pack</a></nav></div></header>`
 }
 
 function staticFooter() {
   const year = new Date().getFullYear()
-  return `<footer class="site-footer"><div class="shell-width footer-main"><div class="footer-brand"><span class="footer-name">FormPack</span><p>Private file preparation for strict application forms.</p></div><nav class="footer-group" aria-label="Tools"><h2 class="footer-heading">Tools</h2><a href="/fix">Fix a rejection</a><a href="/batch">Batch compress</a><a href="/file-checker">Check a file</a><a href="/presets">Exam presets</a></nav><nav class="footer-group" aria-label="Learn"><h2 class="footer-heading">Learn</h2><a href="/guides">Guides</a><a href="/about">About</a><a href="/editorial">Editorial</a><a href="/contact">Contact</a></nav><nav class="footer-group" aria-label="Legal"><h2 class="footer-heading">Legal</h2><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a><a href="/terms">Terms</a><a href="/limitations">Limitations</a></nav></div><div class="shell-width footer-bottom"><p class="footer-copy" dir="ltr">© ${year} FormPack</p><p class="footer-note">FormPack checks file rules. It cannot guarantee approval by a portal or authority. Always confirm the current official instructions.</p><a class="footer-top" href="#top">Back to top ↑</a></div></footer>`
+  return `<footer class="site-footer"><div class="shell-width footer-main"><div class="footer-brand"><span class="footer-name">FormPack</span><p>Private file preparation for strict application forms.</p></div><nav class="footer-group" aria-label="Tools"><h2 class="footer-heading">Tools</h2><a href="/fix">Fix a rejection</a><a href="/batch">Batch compress</a><a href="/file-checker">Check a file</a></nav><nav class="footer-group" aria-label="Learn"><h2 class="footer-heading">Learn</h2><a href="/about">About</a><a href="/editorial">Editorial</a><a href="/contact">Contact</a></nav><nav class="footer-group" aria-label="Legal"><h2 class="footer-heading">Legal</h2><a href="/privacy">Privacy</a><a href="/cookies">Cookies</a><a href="/terms">Terms</a><a href="/limitations">Limitations</a></nav></div><div class="shell-width footer-bottom"><p class="footer-copy" dir="ltr">© ${year} FormPack</p><p class="footer-note">FormPack checks file rules. It cannot guarantee approval by a portal or authority. Always confirm the current official instructions.</p><a class="footer-top" href="#top">Back to top ↑</a></div></footer>`
 }
 
 function staticShell(body: string) {
@@ -192,175 +192,39 @@ function homeBody() {
       formatDate(homeContent.updatedAt)
     )}</span></div><h1>Hit the exact size range.</h1>${articleBodyHtml(
       homeContent
-    )}<p><a href="/presets">Browse exam presets</a> · <a href="/photo-compressor">Compress a photo</a> · <a href="/pdf-compressor">Compress a PDF</a> · <a href="/photo-to-pdf">Combine images into a PDF</a> · <a href="/quick-tools/image-dimensions">Resize an image</a> · <a href="/guides">Read the guides</a></p></article></main>`
+    )}<p><a href="/photo-compressor">Compress a photo</a> · <a href="/pdf-compressor">Compress a PDF</a> · <a href="/photo-to-pdf">Combine images into a PDF</a> · <a href="/quick-tools/image-dimensions">Resize an image</a></p></article></main>`
   )
 }
 
-function guideBody(guide: SeoGuide) {
-  const meta = `<div class="guide-article-meta"><span>${escapeHtml(
-    guide.audience
-  )}</span><span>By ${escapeHtml(SITE.author)}</span><span>Last updated ${escapeHtml(
-    formatDate(guide.updatedAt)
-  )}</span></div>`
-  const body = `<p>${escapeHtml(guide.summary)}</p>${guide.sections
-    .map(sectionHtml)
-    .join("")}${faqsHtml(guide.faqs)}${sourcesHtml(guide.sources)}`
-  const links = `<p><a href="/prepare">Prepare an application pack</a> · <a href="/quick-tools">Use a quick tool</a> · <a href="/guides">Browse all guides</a></p>`
+function guideBody(_guide: SeoGuide) {
   return staticShell(
-    `<main id="main-content" class="page-frame shell-width"><article class="guide-article">${meta}<h1>${escapeHtml(
-      guide.title
-    )}</h1>${body}${links}</article></main>`
+    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>This guide is temporarily unavailable</h1><p>This page previously contained an AI-drafted guide that was not checked by a person against current official instructions. It has been taken down because it could be inaccurate or out of date. Refer to the current instructions from the relevant application authority.</p><p><a href="/quick-tools">Use the file tools</a> · <a href="/contact">Report a correction</a></p></article></main>`
   )
 }
 
 function guideIndexBody() {
-  const items = seoGuides
-    .map(
-      (guide) =>
-        `<li><a href="/guides/${escapeHtml(guide.slug)}">${escapeHtml(
-          guide.title
-        )}</a> — ${escapeHtml(guide.summary)}</li>`
-    )
-    .join("")
   return staticShell(
-    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>Application file checklists and guides</h1><p>Plain-language checklists for turning an official upload rule into measurable checks and a final human review. Each guide explains what software can measure, what you still need to inspect, and which official source to use.</p><ul>${items}</ul><p><a href="/photo-compressor">Compress a photo</a> · <a href="/pdf-compressor">Compress a PDF</a> · <a href="/photo-to-pdf">Combine images into a PDF</a></p></article></main>`
+    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>Guides temporarily paused</h1><p>Earlier guides were drafted with AI and published without human fact-checking, so they may be inaccurate or out of date. We have removed them from this site while we work on a reliable review process. Use the current official instructions for your application.</p><p><a href="/quick-tools">Use the file tools</a> · <a href="/contact">Contact FormPack</a></p></article></main>`
   )
 }
 
 function presetIndexBody() {
-  const items = examFamilies
-    .map(
-      (family) =>
-        `<li><a href="/presets/${escapeHtml(family.slug)}">${escapeHtml(
-          family.name
-        )}</a> — ${escapeHtml(family.description)}<br /><small>Covers: ${family.exams
-          .map((exam) => escapeHtml(exam.exam))
-          .join(", ")}</small></li>`
-    )
-    .join("")
   return staticShell(
-    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>Exam file presets</h1><p>Start with the photo, signature, thumb impression, and declaration values commonly published for your exam family. Each page compares the exams in the family, explains where the rules differ, and shows how to prepare every field. These presets are a preparation reference, not an official approval. Confirm every value against the current official notice.</p><ul>${items}</ul><p><a href="/photo-compressor">Compress a photo</a> · <a href="/pdf-compressor">Compress a PDF</a> · <a href="/guides">Read the guides</a></p></article></main>`
+    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>Exam presets temporarily paused</h1><p>FormPack has withdrawn exam presets until their cycle-specific requirements can be checked against current official notices. Enter the values shown on your current application notice in the file tools.</p><p><a href="/prepare">Enter your requirements</a> · <a href="/quick-tools">Open quick tools</a></p></article></main>`
   )
 }
 
-function presetBody(family: ExamFamily) {
-  const examItems = family.exams
-    .map(
-      (exam) =>
-        `<li><strong>${escapeHtml(exam.exam)}</strong> — ${escapeHtml(
-          exam.authority
-        )} · ${escapeHtml(exam.cycle)}. ${escapeHtml(exam.summary)}</li>`
-    )
-    .join("")
-
-  const tables = family.exams
-    .map((exam) => {
-      const rows = exam.fields
-        .map(
-          (field) =>
-            `<tr><td data-label="Field"><strong>${escapeHtml(field.label)}</strong>${
-              field.notes ? `<small>${escapeHtml(field.notes)}</small>` : ""
-            }</td><td data-label="Format">${field.format}</td><td data-label="Size">${field.minKb}–${field.maxKb} KB</td><td data-label="Dimensions">${escapeHtml(
-              field.dimensionsLabel
-            )}</td><td data-label="Prepare"><a href="${escapeHtml(presetFieldHref(exam, field))}">Open tool →</a></td></tr>`
-        )
-        .join("")
-      return `<section><h2>${escapeHtml(exam.exam)} upload rules</h2><div class="preset-table-wrap" tabindex="0" role="region" aria-label="${escapeHtml(exam.exam)} upload rules"><table class="preset-table"><caption class="sr-only">${escapeHtml(exam.exam)} upload rules</caption><thead><tr><th scope="col">Field</th><th scope="col">Format</th><th scope="col">Size</th><th scope="col">Dimensions</th><th scope="col">Prepare</th></tr></thead><tbody>${rows}</tbody></table></div><p class="preset-source"><a href="${escapeHtml(exam.source.url)}" rel="noopener noreferrer">${escapeHtml(exam.source.label)}</a></p></section>`
-    })
-    .join("")
-
-  const list = (items: string[], ordered = false) =>
-    `<${ordered ? "ol" : "ul"}>${items
-      .map((item) => `<li>${escapeHtml(item)}</li>`)
-      .join("")}</${ordered ? "ol" : "ul"}>`
-
-  const guideSlugs = [...new Set(family.exams.map((exam) => exam.guideSlug))]
-    .filter((slug): slug is string => Boolean(slug))
-  const guideLinks = guideSlugs
-    .map((slug) => {
-      const guide = seoGuides.find((item) => item.slug === slug)
-      return guide
-        ? `<li><a href="/guides/${escapeHtml(slug)}">${escapeHtml(guide.title)}</a></li>`
-        : ""
-    })
-    .filter(Boolean)
-    .join("")
-
-  const meta = `<div class="guide-article-meta"><span>${family.exams.length} exams covered</span><span>Last updated ${escapeHtml(
-    formatDate(family.updatedAt)
-  )}</span></div>`
-
+function presetBody(_family: ExamFamily) {
   return staticShell(
-    `<main id="main-content" class="page-frame shell-width"><article class="guide-article">${meta}<h1>${escapeHtml(
-      family.name
-    )} photo and signature requirements</h1>${family.intro
-      .map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`)
-      .join("")}<section><h2>Exams covered</h2><ul>${examItems}</ul></section>${tables}<section><h2>What changes between these exams</h2>${list(
-      family.differences
-    )}</section><section><h2>How to prepare the files</h2>${list(
-      family.steps,
-      true
-    )}</section><section><h2>Why a correctly sized file still gets rejected</h2>${list(
-      family.rejectionReasons
-    )}</section><section><h2>Important notes</h2>${list(
-      family.notes
-    )}</section>${faqsHtml(family.faqs)}${sourcesHtml(
-      family.sources
-    )}${guideLinks ? `<section><h2>Related preparation guides</h2><ul>${guideLinks}</ul></section>` : ""}<p class="preset-guide-link"><a href="/presets">Browse all exam families</a> · <a href="/photo-compressor">Open the photo tool</a> · <a href="/guides">Read the guides</a></p></article></main>`
+    `<main id="main-content" class="page-frame shell-width"><article class="guide-article"><h1>Exam preset temporarily paused</h1><p>FormPack has withdrawn this exam preset while its current-cycle requirements are checked against official notices. Use the current application notice as your source of requirements.</p><p><a href="/prepare">Enter your requirements</a> · <a href="/quick-tools">Open quick tools</a></p></article></main>`
   )
-}
-
-function presetSchema(family: ExamFamily, siteUrl: string) {
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: `${family.name} photo and signature requirements`,
-        description: family.description,
-        url: `${siteUrl}/presets/${family.slug}`,
-        datePublished: family.updatedAt,
-        dateModified: family.updatedAt,
-        author: { "@type": "Organization", name: SITE.author },
-        publisher: { "@type": "Organization", name: SITE.name, url: siteUrl },
-        isPartOf: { "@type": "WebSite", name: SITE.name, url: siteUrl },
-        about: family.exams.map((exam) => exam.exam).join(", "),
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: family.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: { "@type": "Answer", text: faq.answer },
-        })),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Exam presets",
-            item: `${siteUrl}/presets`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: family.name,
-            item: `${siteUrl}/presets/${family.slug}`,
-          },
-        ],
-      },
-    ],
-  }
 }
 
 function toolBody(pathName: string) {
   const content = toolContent[pathName]
   return articlePageBody(
     content,
-    `<p><a href="/">Return to FormPack</a> · <a href="/quick-tools">More quick tools</a> · <a href="/guides">Read the guides</a></p>`
+    `<p><a href="/">Return to FormPack</a> · <a href="/quick-tools">More quick tools</a></p>`
   )
 }
 
@@ -379,52 +243,6 @@ function homeSchema(siteUrl: string) {
         name: SITE.name,
         url: siteUrl,
         email: SITE.email,
-      },
-    ],
-  }
-}
-
-function guideSchema(guide: SeoGuide, siteUrl: string) {
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Article",
-        headline: guide.title,
-        description: guide.description,
-        url: `${siteUrl}/guides/${guide.slug}`,
-        datePublished: guide.updatedAt,
-        dateModified: guide.updatedAt,
-        author: { "@type": "Organization", name: SITE.author },
-        publisher: { "@type": "Organization", name: SITE.name, url: siteUrl },
-        isPartOf: { "@type": "WebSite", name: SITE.name, url: siteUrl },
-        about: guide.audience,
-      },
-      {
-        "@type": "FAQPage",
-        mainEntity: guide.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.question,
-          acceptedAnswer: { "@type": "Answer", text: faq.answer },
-        })),
-      },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: siteUrl },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: "Guides",
-            item: `${siteUrl}/guides`,
-          },
-          {
-            "@type": "ListItem",
-            position: 3,
-            name: guide.title,
-            item: `${siteUrl}/guides/${guide.slug}`,
-          },
-        ],
       },
     ],
   }
@@ -505,41 +323,28 @@ export function generateStaticSeoPages(root = process.cwd()) {
       description:
         "Browse exam-specific photo, signature, thumb impression, and declaration rules for SSC, IBPS, SBI, RRB, NTA, and other applications.",
       body: presetIndexBody(),
-      jsonLd: {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Exam file presets",
-        url: `${siteUrl}/presets`,
-      },
+      robots: "noindex,follow",
     },
     ...examFamilies.map((family) => ({
       pathName: `/presets/${family.slug}`,
-      title: family.seoTitle,
-      description: family.description,
+      title: `${family.name} preset paused | FormPack`,
+      description: "This exam preset is paused while current requirements are verified.",
       body: presetBody(family),
-      type: "article" as const,
-      jsonLd: presetSchema(family, siteUrl),
+      robots: "noindex,follow" as const,
     })),
     {
       pathName: "/guides",
-      title: "Application file checklists and guides | FormPack",
-      description:
-        "Plain-language checklists for application photos, signatures, PDFs, and file-size rejections.",
+      title: "Guides temporarily paused | FormPack",
+      description: "FormPack guides are temporarily paused while a human review process is developed.",
       body: guideIndexBody(),
-      jsonLd: {
-        "@context": "https://schema.org",
-        "@type": "CollectionPage",
-        name: "Application file checklists and guides",
-        url: `${siteUrl}/guides`,
-      },
+      robots: "noindex,follow",
     },
     ...seoGuides.map((guide) => ({
       pathName: `/guides/${guide.slug}`,
-      title: guide.seoTitle,
-      description: guide.description,
+      title: "Guide temporarily unavailable | FormPack",
+      description: "This FormPack guide is temporarily unavailable while its content review process is improved.",
       body: guideBody(guide),
-      type: "article" as const,
-      jsonLd: guideSchema(guide, siteUrl),
+      robots: "noindex,follow" as const,
     })),
     ...Object.keys(toolContent).map((pathName) => ({
       pathName,

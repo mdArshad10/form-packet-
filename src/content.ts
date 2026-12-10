@@ -26,6 +26,7 @@ export type ArticleContent = {
 
 export const SITE = {
   name: "FormPack",
+  author: "FormPack",
   url: "https://www.formpack.online",
   email: "support@formpack.online",
   updatedAt: "2026-10-20",
@@ -840,10 +841,10 @@ export const sitePages = {
         ],
       },
       {
-        heading: "How content is reviewed",
+        heading: "Guide status",
         paragraphs: [
-          "Guides are written to explain a measurable rule, the practical steps, and the limits of what a browser can check. Each guide lists the date it was last updated and links to the official source where one is available.",
-          "When a portal changes a requirement, the guide is updated rather than left as a generic checklist. If you find an error, use the contact page and include the guide URL and the official instruction.",
+          "Some guides on this site are drafted with AI and are published without a person checking each detail against a current official notice. They may be incomplete, inaccurate, or out of date. We have paused promoting these guides while we work out a reliable review process.",
+          "Use FormPack's tools to measure file properties, and use the current instructions from the application portal for its requirements. If you find an error on a guide, email support@formpack.online with its URL and the authoritative correction.",
         ],
       },
       {
@@ -1144,9 +1145,9 @@ export const sitePages = {
   editorial: {
     title: "Editorial Policy",
     description:
-      "How FormPack creates and corrects its AI-drafted file-preparation guides.",
+      "How FormPack handles its application guides, source checks, and corrections.",
     intro: [
-      "FormPack publishes practical guides about application file requirements. The guides are drafted with AI and currently go live without human fact-checking. This page explains that limitation and how to report corrections.",
+      "FormPack previously published AI-drafted application guides without human fact-checking. Those guides are temporarily unavailable while we work on a reliable review process. This page explains the current limits and how to report corrections.",
     ],
     sections: [
       {
@@ -1158,13 +1159,13 @@ export const sitePages = {
       {
         heading: "How the guides are made",
         paragraphs: [
-          "Guides are drafted with AI. A person does not currently fact-check each draft before publication, so details may be inaccurate or out of date. Do not use a FormPack guide as the source of an application requirement.",
+          "The guides previously available on FormPack were drafted with AI and were not fact-checked by a person before publication. Their details may be inaccurate or out of date. They have been removed from public view; do not rely on a copy as the source of an application requirement.",
         ],
       },
       {
         heading: "Verification status",
         paragraphs: [
-          "The guides have not been systematically checked against current official notices. Before acting, open the notice for your exact application cycle and copy its requirements. We will update this policy if a human verification process is introduced.",
+          "The withdrawn guides were not systematically checked against current official notices. Before acting, open the notice for your exact application cycle and copy its requirements. We will keep the guides unavailable until a reliable human review process is in place.",
         ],
       },
       {
@@ -1190,7 +1191,7 @@ export const sitePages = {
       {
         question: "Who writes the guides?",
         answer:
-          "FormPack guides are drafted with AI and are currently published without human fact-checking. They may contain outdated or incorrect information. Always use the current official notice as the authority, and send corrections to support@formpack.online.",
+          "The guides previously available on FormPack were drafted with AI and were not human fact-checked. They have been withdrawn while we work on a reliable review process. Always use the current official notice as the authority, and send corrections to support@formpack.online.",
       },
       {
         question: "How do I report an error?",

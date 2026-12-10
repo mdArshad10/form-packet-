@@ -347,7 +347,7 @@ export const examPresets: ExamPreset[] = [
 
 // Preset values are withdrawn until they have been checked against
 // cycle-specific official notices; never prefill them into a user tool.
-export function getExamPreset(_slug: string): undefined {
+export function getExamPreset(_slug: string): ExamPreset | undefined {
   return undefined
 }
 

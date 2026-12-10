@@ -1,887 +1,965 @@
 {
-  "version": 1,
+  "version": 2,
   "skills": {
     "a-b-test-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/a-b-test-design/SKILL.md",
-      "computedHash": "889d54d75332430310e69e08276a8a4ebb04735097eb30a5286c403ef7eb612e"
+      "computedHash": "a371feedf4cd43d1295334a652094c454e1bd73440718f6f22625e9f91efd11f"
     },
     "accessibility-audit": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/accessibility-audit/SKILL.md",
-      "computedHash": "de17916b3b90af778044c1b2036d1ddb96e8d9cfa5f0c17229f2d3f77dffe157"
+      "computedHash": "1e2704be3c5660aa511b25f416d15075acec4f5bcfddb41219e4897590a6530b"
     },
     "accessibility-test-plan": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/accessibility-test-plan/SKILL.md",
-      "computedHash": "5689076e49d5bd5d29e079a98345d07ff1443b38da034497d4346982cdeebada"
+      "computedHash": "d673679d4bb94405c9f0c772ec8520447dd37c978c42a424363766b83c6d315d"
     },
     "aesthetic-usability": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/aesthetic-usability/SKILL.md",
-      "computedHash": "20683f668f3ca32f31460cefe40052bacb5b2e07e819b3d16c66b12c4aa80875"
+      "computedHash": "eaa418d9080eb6faf98a6e468ada2587ba0e5f86413eda33dc392bda13d8f5fe"
     },
     "affinity-diagram": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/affinity-diagram/SKILL.md",
-      "computedHash": "98a75e3b77da408576af9f20a578a3aeba4fcfb9b4453c1b5696b88f399e88ab"
+      "computedHash": "19fa2fec4273281ba5a929dfdf58a2a1ed72b889b7b5bb069ed2da0a8601d576"
     },
     "animate": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/animate/SKILL.md",
-      "computedHash": "609e30351bf518b21a8cfe87cd1111554855527075d6563605bafe61963252f7"
+      "computedHash": "bfde0abcfed2a276df349e285c985b04d908a4e546cf7ad575ea64d31da40dca"
     },
     "animate-expo": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/animate-expo/SKILL.md",
-      "computedHash": "c9eaf6603b97ca61b05c7561e1045b2f58b6d84cdf8d67565bff23a9ff94ce8a"
+      "computedHash": "c06aa66638cf05bf74930096d54ff25e2a31dea3341403e692acfcfacb1108a0"
     },
     "animation-principles": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/animation-principles/SKILL.md",
-      "computedHash": "56a82df54ca073b43ad69581793f1b2f34138242b97494c1a8c9fabd8cc2aed1"
+      "computedHash": "f9bf5549a4511b84eeb793f36801a2dd2d4d1ca28790eeeac5ef3152a8964758"
     },
     "animation-vocabulary": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/animation-vocabulary/SKILL.md",
-      "computedHash": "39319fc9a33c15be08666b3685f58666f042ff36bb902b7814c0834a5ba99df4"
+      "computedHash": "9c7f01918f4bacf2378c8644155f3cfc875244afba6047feac7e1bda8b65eefd"
     },
     "apple-design": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/apple-design/SKILL.md",
-      "computedHash": "8b94db67cb9edaad5f1501010804caa610131f1d2dfda0a27664b2e858deade3"
+      "computedHash": "4752d2d4207173cf812960e8c1308103aab1786a4919e571d6722653f56b9696"
     },
     "ask-sonner": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/ask-sonner/SKILL.md",
-      "computedHash": "23f724e97247b2003ccc479f3a9b3af8e4191a0e133b94ee6b73f8405349687f"
+      "computedHash": "ac3576ffcc547ec05e99a7602035ef919d0ab8c2ccae4cdb0fa5541031d8435d"
     },
     "better-accessibility": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "79091ba273cc14c39823cc742a495b966c4b2c5678a5c22b2394c3852d0c22e9",
+      "computedHash": "f3c5d3acfd35cc173be0ec78ad19b939956d1250c62c3441889fa9fb8adf5c39",
       "wellKnownDigest": "sha256:4a290c6b6ac81bfccbddac65d79eb7d6175aff2e38b9fa65ed8877aeda52ee8f"
     },
     "better-colors": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "8d749a233c380f340c32194a11ad5fb4ffa6d150976fc7f1c47f2f08b45820e6",
+      "computedHash": "cefc7997ea006a4e6147031b38155b0a4ab63ec719c1dea8e3a5dc13538b4453",
       "wellKnownDigest": "sha256:4c8e3ddbb15fa5597aa3414dbec137051d441c4818a6f9105c404e7d70fe5866"
     },
     "better-interface": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "369ea77a6cf30910ce4cd896c70a9608c3681b112c87c944378d75055446b3c5",
+      "computedHash": "4d30d859718172260041c31cb2d7009c04e49c185395028352ddef4daad90aca",
       "wellKnownDigest": "sha256:89db3a45878c39c48716c6a228826b2bdb14c32a5ac36d88abb93d5048dfa0dc"
     },
     "better-layout": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "75df358bc65382fbd9da570e98abd7aee9fbe582743ca4384882d9f9e9feac27",
+      "computedHash": "058733a194366bb9d9deaf2dcb394146ee3943b3b89da5cc78283e0683fc8154",
       "wellKnownDigest": "sha256:2047e27e43f5c0b91b2743661719b557f625309d57cb81b0e80bc8b5488ec18a"
     },
     "better-typography": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "6ace489973b913c7393f17f2298da911d2eed3835ded6fec08fd2e78d60ce1af",
+      "computedHash": "ae43320d61815cc20abe7475ec2074abd8e9462e8954877d707ca640fbdf015b",
       "wellKnownDigest": "sha256:8972837d2eefe0fe141bc6c6a13d468f013ffeec6408e673cd05dc18180138e9"
     },
     "better-ui": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "bfa2659a130f2058e1ad51bb1592f01542b8a6bfe53d4f8c409115c706e8deab",
+      "computedHash": "6289b4b254a16dc8f2f0835f9c2608e17dd34388b91b503a01db2fde58c6c556",
       "wellKnownDigest": "sha256:1d6d2a8a9b5d16350f8c4564dfcca38b52cc8914a22521925f212dae724dff1f"
     },
     "better-writing": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "f14dfc11f9685a3d3e116250dd4446ff6110ea9dd4639c6d86d988b1bdf431c7",
+      "computedHash": "ec364fde447913467846488da4e384df298f16b201e15e20ba6e2e172064cf1d",
       "wellKnownDigest": "sha256:134c920aeecbfde99791ff8dad7dd35947cee7653fa6f853d8caa54c020cde01"
     },
     "break": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "b38ee955d035b89612a21af9bbbb9b5f52a98362b6ee51469f8b0beeb941be79",
+      "computedHash": "8f60a99ddedd1410335ab1e008c5bbf28c33eb59da43bf032d088cef8f7f8879",
       "wellKnownDigest": "sha256:9cf8aa861521a634946a0ae32799bfd4e35563568d9f766530109e969529ab3b"
     },
     "business-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/business-design/SKILL.md",
-      "computedHash": "ed2fe8d9f687a7d7913703921812e455c85923658e1bed8cb717ef253fb4804d"
+      "computedHash": "1e83f066f2ce779d9b33e8ed21b27d7c335e2bd6ebc9a030399cb4e3273b6163"
     },
     "card-sort-analysis": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/card-sort-analysis/SKILL.md",
-      "computedHash": "ec325dbfd4bcafaccfb6c3b84939b169561c27ce355c196608eca50caed16ec3"
+      "computedHash": "66c10d399cdf60b9e4db767a1a6e6a7458a05d701339544c630fc24226457afc"
     },
     "case-study": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/case-study/SKILL.md",
-      "computedHash": "ed27b9e97e9a5f6d725b5361053ca6e62e21c25ff0651ccec3c47ca299382231"
+      "computedHash": "3b005b7832787362c3e1baee114ce776277ce59f3f504661429ba87a1a06d787"
     },
     "cinematic-gsap-lenis-motion-system": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "13ad81f736be217bb0ee2d51a4f2cce2f773f718ba7a8e44ee55c9caca5ab472",
+      "computedHash": "23a192c5d596473de57b37dc56ca3d4533393c7d8cea0decc565ff09700f5eea",
       "wellKnownDigest": "sha256:4b2a5e8fd23958fe8ce4214ea96a80953820ca830c0843a350cc9eb43b64d296"
     },
     "cinematic-scroll-storytelling": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "ce9be5b8aca87f121fea150bf92e0ea34c4e92b50878cdbd8793cc69f2703388",
+      "computedHash": "b6662af0ef2e90de954d85f7e9665c3b4b6d8e00d2e6388d593aeb0492469926",
       "wellKnownDigest": "sha256:5f259397fcd102db4f6adf24f82d3186b39179ede5177ddf08b39bc51dc4c292"
     },
     "click-test-plan": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/click-test-plan/SKILL.md",
-      "computedHash": "e8f72c2aa22f3295233f8b6ca3e618a2edb7145bdd6326addfd9edac42d1917f"
+      "computedHash": "51ea240705b565e43a09d1489e11a836343aad852008937b85ef256874584371"
     },
     "color-system": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/color-system/SKILL.md",
-      "computedHash": "00668079fe31fd68331a8d51122cab722b7e3722d4464a2c8885a7fccdd0d2d0"
+      "computedHash": "f550f81c7f2979c9d6cb54b5c7b0f19c912e5d3e84d81b4c9d392e5a588a1c4c"
     },
     "competitive-analysis": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/competitive-analysis/SKILL.md",
-      "computedHash": "ebb52b9554e986faa613384a992d4a3229953fc6f0978105c303904810a6069d"
+      "computedHash": "8904a31fe8ede0f709e7aac94af4055ab5f0b8b60ec8d38b46f4ca2646836113"
     },
     "component-spec": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/component-spec/SKILL.md",
-      "computedHash": "9102b527cd65b30f2e2f4683cda72025e29be6a00729d5e257468d3413d826c3"
+      "computedHash": "803eed873263ca345baa5e67fc5f0148e6131ac47d94645a4c2092e640d94667"
     },
     "content-strategy": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/content-strategy/SKILL.md",
-      "computedHash": "e7176e4b08160b8edb3d357c2a96148bd21bf0ab9d0cbabb349415f890534508"
+      "computedHash": "e5b0f768febaeaeed81b2f4e9aa418e345fdadad20640bcad10bf7b20c606a8f"
     },
     "conversational-ux": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/conversational-ux/SKILL.md",
-      "computedHash": "99957dea6a9324721182dfab64f134f3179911501e8c1c0bcebbf46bdf92eebc"
+      "computedHash": "46b29b1ab70af49d7763b32908c435558e4306853cada645e99740cbd38c5f39"
+    },
+    "creative": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/creative/SKILL.md",
+      "computedHash": "9c8aa30e6307afb017d5c95e85c153ab5a99a53268f9b0acdc097c3a974f656e"
     },
     "critique-affordance": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-affordance/SKILL.md",
-      "computedHash": "f072c49daf5412858cde952be86ebc3fd3961102de99dbbecd836509716f5bd0"
+      "computedHash": "65ce7ac344fb051b53aa61a19226eb565d9ffef19b024070766123de2b69f1bd"
     },
     "critique-brand-consistency": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-brand-consistency/SKILL.md",
-      "computedHash": "54b16064566be043e1c7e440a9bb155a07f52665092082f364494a352ee8216c"
+      "computedHash": "18fe69016a34b504782c0e0de2df27d423fae3db21c98469e0338c5fba59496d"
     },
     "critique-color": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-color/SKILL.md",
-      "computedHash": "0c2276ac21da087358dd24627fbe04a54e9865bde74d94e1b90080967a92944d"
+      "computedHash": "98f7a23a5d9d814afcc478113b7f9ab219d37be1db241297c79f946ed9ceb8da"
     },
     "critique-composition": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-composition/SKILL.md",
-      "computedHash": "16b16914c243a55071e9e7a8e5775530ffa7751729169eb96a6be37873833911"
+      "computedHash": "ffe2ee6f78400bb1f1e18aba066af4dd6f1699c4ba08ddfc0c0d6202d2cf43d1"
     },
     "critique-information-density": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-information-density/SKILL.md",
-      "computedHash": "38d561355860318c188c83d343b8ab432c96b79279b92a6a4482a8927bd22d26"
+      "computedHash": "d542f26e8d9526904c181a1e4c082caa676a88285f3a54bd56812c9977a1fee4"
     },
     "critique-typography": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-typography/SKILL.md",
-      "computedHash": "ff2a6ad32a09b53f8b59a44044c7a0f0d5a18be1bc0fdfe54d91f2c4053fb593"
+      "computedHash": "63e2435049402ba7f6e0746f55677b9367b9ae635ba0ce9768e453172a27a0c1"
     },
     "critique-visual-hierarchy": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "visual-critique/skills/critique-visual-hierarchy/SKILL.md",
-      "computedHash": "eec84a68c232c63c7a519c376b00758f44352c35bd0c5c8d8668df379418c670"
+      "computedHash": "18463307244656a17d8829e5789f69334edaefffb463ef52e3ac0917b4dc705d"
     },
     "dark-mode-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/dark-mode-design/SKILL.md",
-      "computedHash": "1389e4e63cfd7ffcc7bd363d9ab3556935c76107f9cf595451a4730438e701cf"
+      "computedHash": "a04e8eb924c96d387b374cd0307037c4e15b90587301fdb193b9ecc25bf473f4"
     },
     "data-visualization": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/data-visualization/SKILL.md",
-      "computedHash": "ce533aae19c00c0dd7971befdae35328f837a72a479e5f8107b1e6f20543a967"
+      "computedHash": "c6f41dedf0215a92caada13ff01202396a8c121cc8f778075b85b657b7f68ab4"
     },
     "design-brief": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/design-brief/SKILL.md",
-      "computedHash": "f0c2e590d8977ce4c584de62f9f30d61afe9543d5be3ba4921438453e40abec9"
+      "computedHash": "47984b594c2538c2613d74507d869d2db0fce843f6ef84e02aacf2e365206b9e"
     },
     "design-critique": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-critique/SKILL.md",
-      "computedHash": "453dde9c728dee56786c9cffc331230f42f562cdc9360e5fe806f743c201ca5b"
+      "computedHash": "ccc56c3edfd85c1dd92f3f37a4914a05d442f3f8fb1fafc379d3a5132b1867fc"
     },
     "design-debt-audit": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-debt-audit/SKILL.md",
-      "computedHash": "0a4fd05f31ac09013502ae1f60e0665c65772b8f3f0390606d2c062ae68e2647"
+      "computedHash": "b95e755885cf41e146dd0cf8ceb2687b9a4c1262a4ace4f452faed20dc04d833"
     },
     "design-impact-reporting": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-impact-reporting/SKILL.md",
-      "computedHash": "67d4bbbca8afacdd4ca3c004f589fdcfeb78ca08bf5ebd94c72ef48024508b5f"
+      "computedHash": "bbc205509b07ecda458c8051c34fa7091fc4bcb64c5f1c770744c3b0e9328c94"
     },
     "design-negotiation": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/design-negotiation/SKILL.md",
-      "computedHash": "3ebc7812a88d1a5ca4457037046c3390c53b1f13334f60dfbb1ff3be5710e939"
+      "computedHash": "8953a9ccebb6ac96ba4045c772a7301d627b04b038542240c512f03d57d58963"
     },
     "design-principles": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/design-principles/SKILL.md",
-      "computedHash": "5bc2e85ce2b6a7b874077ba2763ae37c04ba6b9be90936fe1e508da7737bbbf8"
+      "computedHash": "3dfae603ac622b1341a3fc4b813e0b384f2c688b1b106de12b6c4acfce09d313"
     },
     "design-qa-checklist": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-qa-checklist/SKILL.md",
-      "computedHash": "9cc991b9928b9ee7982fc315ee086b371732ded8cfc94c117c497def34156d5a"
+      "computedHash": "be16d83357782d903e6302f64c2cddc1514f85865f7c55dc06303a2c8cfa8d46"
     },
     "design-rationale": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/design-rationale/SKILL.md",
-      "computedHash": "a8dbb6d0780279b5f0ad842411d196d168ebb3ef1140d02b0e84d64abea2d4b4"
+      "computedHash": "f0aec48c342a38bde4ffff649d4f25f3257f54fc0a53201c73bc26c27107d2e2"
     },
     "design-review-process": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-review-process/SKILL.md",
-      "computedHash": "538461a94b7b41312f5c2e5630ce570c7f66499c808fa187c98001135cc574e7"
+      "computedHash": "f85e6c2ded7401389b07e15acb0ba9b0719ed23422dc68e0de60493fdcb048a9"
     },
     "design-sprint-plan": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/design-sprint-plan/SKILL.md",
-      "computedHash": "2acc06857170f0bb39c7818dba23ddd3127a74d745a7543f33afc901b0bac58b"
+      "computedHash": "4fc2c3ad7d695eb4a77cc2c1da58db503c2194db944d440f9a5906707d8485e4"
     },
     "design-system-adoption": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/design-system-adoption/SKILL.md",
-      "computedHash": "9e5f8edc2e92d05cfbbdc309486a23ae7c4f50317aa8327f768e4c08fa73cfe7"
+      "computedHash": "208c18195a36e99033e17815fd2baa4096ce1b62d507f6436788532fea404b9c"
     },
     "design-system-governance": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/design-system-governance/SKILL.md",
-      "computedHash": "6c5512fce65aeb1b457405ffd08b7508b08961cd112f78e95a141e45fd174931"
+      "computedHash": "71d6347ab9eca5793bf50d78135e74b4e3342d211168b57cef62ec2d238cd6a7"
     },
     "design-token": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/design-token/SKILL.md",
-      "computedHash": "b5db4a826e1741ff7ab2f87d2b850ddbe81734e249846819e4a13f2eace415d8"
+      "computedHash": "3dbc113828d4d8fdc470873124306877421b4b264406420f10814709c6e6a0d0"
     },
     "design-token-audit": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/design-token-audit/SKILL.md",
-      "computedHash": "d2f3a1b665c2eb9499f0d3d2e689f64b3bc659f787c0f0f3072b3206b2ab5c46"
+      "computedHash": "20f801fafe2c11f22437206440bceca240ea04a745918f1f9843a10a4fbfbe2c"
     },
     "diary-study-plan": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/diary-study-plan/SKILL.md",
-      "computedHash": "67d82e42185bb075ddba6459e5a7e861975e2024bdd141785c325718e80114c7"
+      "computedHash": "6c034f200009bd95402256261561e0d09410acca706fd67eb1d78a761ae56c93"
+    },
+    "direct-response-copy": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/direct-response-copy/SKILL.md",
+      "computedHash": "410d27577388ca4fc0f6a8edbae50fd0f85f2c457eb4c8241c2ddd76890d7c31"
     },
     "documentation-template": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/documentation-template/SKILL.md",
-      "computedHash": "82f1c527e28bf961e919e0c6fff39594a2bb24c4db5d6dba1e500f4e1c9155ab"
+      "computedHash": "0c79a16fe23a0f9915b8b18a6f9fba3d0a1478e3c306efb51486cf0297bbcc8c"
     },
     "doherty-threshold": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/doherty-threshold/SKILL.md",
-      "computedHash": "d6078849033aeaf60d0675991a655b14b1d2d23449e16c694066fbd216b049c2"
+      "computedHash": "901705109bed9a39b1f8d77d622f7648686fe2782331ad17e65b3a84ed12f1dc"
     },
     "emil-design-eng": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/emil-design-eng/SKILL.md",
-      "computedHash": "41b0a4dc1a27164fe297845a6c6850a39e9242c42c9be999967fcee9df2c5974"
+      "computedHash": "d80dbb053bf35f3ef9f3ffe493054b76d93f4ae5e2c85a97ee1222677471a622"
     },
     "empathy-map": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/empathy-map/SKILL.md",
-      "computedHash": "50239e2593f1cab13d67585e15f9b7497edd667f349badb3e7ebcb4d42bd30e5"
+      "computedHash": "fec9e73cac5e993cb5da0b6e8299f62c80e5d748251e2ea99532b0e5583b66ee"
     },
     "error-handling-ux": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/error-handling-ux/SKILL.md",
-      "computedHash": "152e18dd60ddddddd73f82b3429b7e2949e5c1033315df0a806abd953f00536f"
+      "computedHash": "f810f7aafa8fd8442bde18550039dfd820a19edf84e6084251194fa2a1c9d521"
     },
     "experience-map": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/experience-map/SKILL.md",
-      "computedHash": "d44208f62ac6682980ec44592879f908a54276ee88b843abccbfdf1e7194535e"
+      "computedHash": "1db2071135cb168775bfd4fe2acb874206863c0667ea904aa604b29f14886876"
     },
     "explain-interface": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "757de163818f5b52e9b43f7f51cfefea61642dd36b788c7140f519c32252ea46",
+      "computedHash": "4ad600b9e5d4c6fcb8a9a8397562f3b5f5053cc137b4d1c4c29610d08ef36611",
       "wellKnownDigest": "sha256:ea2a3bcf31e66919cd91a88c0396b82591dbeda4ac4393faccef3a67ea71d058"
     },
     "feedback-patterns": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/feedback-patterns/SKILL.md",
-      "computedHash": "67989d3fa263a68bea7f5d53c18ad165c516633cefe971d441f7199cf2d1b1cb"
+      "computedHash": "fdd954c641fda1c508794e2e16d11499a1a15c10cb82b0a50a4d742c80a98264"
     },
     "find-animation-opportunities": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/find-animation-opportunities/SKILL.md",
-      "computedHash": "8fb8492eb8fbed1313cb430b5831d925d9b8964ca24f3c41a6244cbd1fd98732"
+      "computedHash": "e62e151525e9269ab118aeeff57cc121aa2923091ff75a85c523a35a01fad20c"
     },
     "fitts-law": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/fitts-law/SKILL.md",
-      "computedHash": "6e79798d5f6b731effde5055301127a173973da39da6b5746b9acfb2e7142aa3"
+      "computedHash": "a3e0668796c1b007d94afb2da9c80f9f769188da47e9e94046fa5c7719e82233"
     },
     "flux-kontext": {
       "source": "prime-skills/runcomfy-agent-skills",
       "sourceType": "github",
       "skillPath": "flux-kontext/SKILL.md",
-      "computedHash": "f4bafaf65ed5f1da1defe05e40fbff2a244c1a69408e8b1727e54e746281aaea"
+      "computedHash": "eab1ab480afb5263662cad6435e83d5a35a465aed71e26a7406ef89bae5fbb1f"
     },
     "form-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/form-design/SKILL.md",
-      "computedHash": "5502def7c0c6647fdcf824b0dedfdf1e70caed50b57c262af322595b1be357eb"
+      "computedHash": "683cb7a36df743692c625e3ceb6bb9f8ce2e43423cfcb40afb9925b37082738c"
     },
     "frontend-design": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "4eabc66183767153e404b39d1b839b1c37f2d82d86f0a0d7e880a579d8d62336",
+      "computedHash": "e1481fcd7484d1bc55f2ca7170b788d7357821f5595d27e7132ec7df6841b0cf",
       "wellKnownDigest": "sha256:665c585455decbcb02116bc928adf5148b9cd0f67b7eb4908c8c0d647c00f68a"
     },
     "gesture-patterns": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/gesture-patterns/SKILL.md",
-      "computedHash": "1254e41fea44e6a389bbcaad865a36279076fcf5d203e082693e2409963efb7b"
+      "computedHash": "aec6648a2654b74494b78190652ff0eac32e6a6a8111dc59c065d23ab1e3e097"
+    },
+    "google-ads-tracking": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/google-ads-tracking/SKILL.md",
+      "computedHash": "b1695d149c7134fd352015e8b045c3ceeac778d69c477bb50b8d1c69d1e8935b"
+    },
+    "google-business-profile": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/google-business-profile/SKILL.md",
+      "computedHash": "ca0bd567c9e0ef214563a88b27f058c958b5862dc6f8e4190f3cc465521843ec"
     },
     "handoff-spec": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/handoff-spec/SKILL.md",
-      "computedHash": "128b9fb90704347ed44b063b04fae31ff562c95d0eb07dc190e989bd9792ac0b"
+      "computedHash": "5343bc6ba7ae1f3b8547fcaa6c8925ef166c3db48b5222c74ceaabe11636552f"
     },
     "heuristic-evaluation": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/heuristic-evaluation/SKILL.md",
-      "computedHash": "46977b283602707446508f145de877387bad5b77f367c36e2232cc7ccbed20ed"
+      "computedHash": "0fffd830cdbdb8807363173506b34e6c856844cfa0d503f144c63282f1d265b8"
     },
     "hicks-law": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/hicks-law/SKILL.md",
-      "computedHash": "ba6c413a426b8c6698c9a7c0e777181809c53c190333481f641b3979b49cff2a"
+      "computedHash": "092ca063116e44075f072b109c5a179257a6ce938721d7cadedc5f049e1635ae"
     },
     "icon-system": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/icon-system/SKILL.md",
-      "computedHash": "5f70ea40e829246d5122af8d3487f9ac2a84474361779267a7f6d3d096d17b9d"
+      "computedHash": "75fc280629892379def5b03807f724f070e414ec93fef3f5078c534db0d5e616"
     },
     "illustration-style": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/illustration-style/SKILL.md",
-      "computedHash": "085cef377895daf3fbdcba21c00089329dd631dd5469d24c667fc48c963fc108"
+      "computedHash": "397d27de067f053ab8fef804eb4881c65fdec9234b6ed401adb55e71c9579861"
     },
     "impeccable": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "3cfd638e6f2a64f98cc0281c8751f92d79b992e104a7d6f1627afdcccc880444",
+      "computedHash": "",
       "wellKnownDigest": "sha256:41cf7990cf496df23dd2ab174351e42a0e2b0c18340d5e8f4a6032ba67a56501"
     },
     "improve-animations": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/improve-animations/SKILL.md",
-      "computedHash": "eeb219a407e325b687af88db25771cc3018e3148245604112f5ac6990b6fd79c"
+      "computedHash": "d1fd903616de3877eb28102be78a19f0585f09e073d719dae2485960317e8c87"
     },
     "information-architecture": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/information-architecture/SKILL.md",
-      "computedHash": "0ff58c8128b6c278d7fa6d8f9a202a338b089bd70c6afb32b61d520ca24fdeee"
+      "computedHash": "072cd213ecb30ad7aed7c3d2e4b7b3db904a9932b4460a6c60220122cab99725"
     },
     "interface-review": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "1c23e3d7c8018908e640a8882f91de6fd7341ef495294fbaee99eecf3d4a17dc",
+      "computedHash": "0b33d01e013375a0d9cbc307ff65fafcbf9b87995915fc17a08fb32f54b2113f",
       "wellKnownDigest": "sha256:a4a59af1474fd63cd8ad6c30b3f546812dde54646e4bdc75cbea6daf3fc574e7"
     },
     "interfaces-that-feel": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/interfaces-that-feel/SKILL.md",
-      "computedHash": "818c0c28f749333f0df693fa2e9f0b09f09a7c2d799fa2361f37f0eef8be6d87"
+      "computedHash": "11ca91d961a5186f47e6579aa3b31f85d82ea97a38dece93ae4a56a2e8d56f00"
     },
     "interview-script": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/interview-script/SKILL.md",
-      "computedHash": "b8d61bb501f30188a9c8caacaa39b427cf10f54aced2c3bb2012f08759cd03ea"
+      "computedHash": "141ed72fe15942d8cb5c982c667816255d5b645ef61ef589e1b39d0b2c1ae72e"
     },
     "jakobs-law": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/jakobs-law/SKILL.md",
-      "computedHash": "c05ac2758d70f7d8b773aa4695de9ca38fef6ccd32f76153c02c71689d2f0e57"
+      "computedHash": "4714ee8f51d3e07ac78f99cf66c718647b04c29d47e2f64e52d696b2086366de"
     },
     "jobs-to-be-done": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/jobs-to-be-done/SKILL.md",
-      "computedHash": "89941b21da3fd72d4efd9795c90c3ecc5b7fe97cb71bf85acb6617ffc9cc87e2"
+      "computedHash": "831a915c4e74e154272f02742bfe4986e48fbe38fa3e6fce654bd40d14ca207b"
     },
     "journey-map": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/journey-map/SKILL.md",
-      "computedHash": "4701f556acb927a542abccf55d76632d37f7c2878a9f1952db23812a69875b36"
+      "computedHash": "6cc9c0c200ffeb395b6dc5d643b50a72a6c199b403d013e23a6ca008d29cc150"
+    },
+    "landing-page": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/landing-page/SKILL.md",
+      "computedHash": "97f9be3fc082361d59e6e2da157022e239dabcce5d2e5d9044ec95a39b9d1e16"
     },
     "law-of-closure": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-closure/SKILL.md",
-      "computedHash": "081cf54a9f13cf1cdd36f20e9327402cd32e36c83c685fa49a4d7f3d2ee65c8d"
+      "computedHash": "5167fc136ac5ad52bf7281eafc95b24346870977ee92a48947a80d93d187556c"
     },
     "law-of-common-region": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-common-region/SKILL.md",
-      "computedHash": "2474831af804b231682909b150d749a974cc2b4ca4caa1ff163945e17c26b292"
+      "computedHash": "653b1f2124b9ff3df104d89aa9627e92b6c87814948f537ac0782e9c43527609"
     },
     "law-of-continuity": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-continuity/SKILL.md",
-      "computedHash": "5d3fc10d8160ac663c4a369da1780333ddb231db36a978c38aa8c102b9f597d5"
+      "computedHash": "c44eff1a985825c3086a1cb3b0bb331a64d5acc767d5985a7893ed74945c382d"
     },
     "law-of-figure-ground": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-figure-ground/SKILL.md",
-      "computedHash": "dc2f7384fd794c5042b625e2bd985aa8e2f2cd5709b51871f88fb5805afb0d1e"
+      "computedHash": "08cff0675204a935cc64df0420bdcd52b766fbdc2bcc31c31bddd47877293123"
     },
     "law-of-proximity": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-proximity/SKILL.md",
-      "computedHash": "6648bc68d6d2964c8d6849d2b3245b383f0368c6e0b9a6aae2e07bfc538692f8"
+      "computedHash": "5c9a354e8205d6de0c9a2a06faa4b9ed9427b10ea1d5afdff9152708d97e0e78"
     },
     "law-of-similarity": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/law-of-similarity/SKILL.md",
-      "computedHash": "66cba9130f8e8dde04d7d0c9cf915274e82ac3380a7b022cde88501d6405731c"
+      "computedHash": "779ae9c09a715382152cfce8fa459b2bad90762ca8b1fcd2e36aa0632edfc1fb"
     },
     "layout-grid": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/layout-grid/SKILL.md",
-      "computedHash": "2b164fa9f3f31e3b0bd019620edf4b32cad8182216006f1ae824d1b12f2635be"
+      "computedHash": "3f8d20682ee56171e2b112674442033c7d20cb9264580a1b428f5b84f8c07aa5"
     },
     "loading-states": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/loading-states/SKILL.md",
-      "computedHash": "ed1cfa4522e0ad02a7a58d52663044b0e62144ee131790c518173aee0ac55856"
+      "computedHash": "84670507ec9ceebb3411a57e202a939073d29b7035ef2b8f63a23982c2256a64"
+    },
+    "local-seo-plan": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/local-seo-plan/SKILL.md",
+      "computedHash": "f65272caa0743d557440fdccff12d05e90e29fe11cf3acd1061ff0cad424613b"
     },
     "localization-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/localization-design/SKILL.md",
-      "computedHash": "559caa9ecb1207b04e4bb72f1ac61d6b2f584d031df789af444c48e4b59a26a0"
+      "computedHash": "3ba2a150217590d04ec29414a25fe95119e2c7ebb0207f76006995cf77f07915"
     },
     "metrics-definition": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/metrics-definition/SKILL.md",
-      "computedHash": "8da6dde53ed3540e8e0d6a4779bdb1ebb973df82cc84633fde969c8da8570453"
+      "computedHash": "890ebe604c5b57a8a15a20fd46751e49a342b1fb29b32e2b35abb1374ee9991b"
     },
     "micro-interaction-spec": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/micro-interaction-spec/SKILL.md",
-      "computedHash": "3333d7898daf18fb194d51aaafb077861e306b9c1d7b07ad976cd4e8b40ffe47"
+      "computedHash": "f99f80f87d9e26f8412f384f0cca109eee448b306fab81ee7b04fa6880dea853"
     },
     "millers-law": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/millers-law/SKILL.md",
-      "computedHash": "e3bbc272a87142d1544751568856e3133eb8815f5450e21b1fbff4f75f0f9763"
+      "computedHash": "66406bbe7fbf9b039cbb337bf3d9943a51e9f8c87d8b01a9551f70b268abf9a8"
     },
     "modern-web-guidance": {
       "source": "googlechrome/modern-web-guidance",
       "sourceType": "github",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "computedHash": "48405ce3611ebdfd7958978117501d0b3d36ac91048cb3a43b36233e8e839d52"
+      "computedHash": "818cc6e34bcfacd7c1b303e759796e082d8a34c291023803649ba118e4caf19f"
     },
     "motion-system": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/motion-system/SKILL.md",
-      "computedHash": "cfb531824276f942336b95e59973637905684bf3e09b969d1b351747df11fea5"
+      "computedHash": "e9492fe3b1e056d47b0cfd34c64657a3191b6475234b4ce0ad69bdab322c0637"
     },
     "naming-convention": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/naming-convention/SKILL.md",
-      "computedHash": "e21932cd151407a9e5ecb1ee03290adcd61d8c9a9eb5bc44b0ab7d112649f326"
+      "computedHash": "644287dea4075fc6caceac4614ebd806a78ee3886486b799922cd3db478f705a"
     },
     "navigation-patterns": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/navigation-patterns/SKILL.md",
-      "computedHash": "4bf813b26fa9109e5438f992a61875264000cd0b2265ebf4e35bdbc410c478b2"
+      "computedHash": "8c3621a27652067dc10159e7013ce436f01db7e3b6b873491fdd950c353a6ba2"
     },
     "north-star-vision": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/north-star-vision/SKILL.md",
-      "computedHash": "53cbd90eb36e1228eacdf5c6b53fa2691db8211f69fdbb834ac845a0f58c55ff"
+      "computedHash": "ffa2c56c9dfd57ce44b95cb60007712882fef04536d463c6f61f5fdeba108bab"
     },
     "onboarding-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/onboarding-design/SKILL.md",
-      "computedHash": "d975ecaf9c104a56a5c7f82db44433be86945417ae8544910c451ed9297d8e3e"
+      "computedHash": "5c2bdb7ffcfa7ba09d903ee4b01f69d9a7218e781573c690b9f06542cea823c8"
     },
     "opportunity-framework": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/opportunity-framework/SKILL.md",
-      "computedHash": "7df4847abee13634e0b461abdb56a68bef4a6f873b87c1f056b4ec55a29f839f"
+      "computedHash": "03b7a1d7274821782a3f91db690d457e6a5c353d5e52ec320cd5794eeaab653d"
     },
     "pattern-library": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/pattern-library/SKILL.md",
-      "computedHash": "227b39496fad3b87bace1441be5dabc81a43a20c0d2086d1178f80bf36d80bb6"
+      "computedHash": "674f68781b03aef0b550ff65110b3870ed84d9f1ccb30701f9bad15223f7e997"
     },
     "peak-end-rule": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/peak-end-rule/SKILL.md",
-      "computedHash": "bd9bb8823a9b3968398daecc3e172776c65988850d4d8dd11fadec59a21355f8"
+      "computedHash": "e52061f6ab63b531f3cf6a0304631c2dfacc9e00ef04978c98689702a35af485"
     },
     "pick-ui-library": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/pick-ui-library/SKILL.md",
-      "computedHash": "f8d4d2cf4677bf54b14f35f62a741add93541bfcb67863315a40164365161b49"
+      "computedHash": "cbfae520514ad32123b55dc8e7fd28ab909ee1ace522744b4e4d447238e04cd9"
     },
     "platform-conventions": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/platform-conventions/SKILL.md",
-      "computedHash": "09490b43da0f204bb84bc1ca0f2f0f2f4763f87a58374c3a33da78f66062e161"
+      "computedHash": "4c96d7b3376baf6016a678fb65db0449c2b3cc7565c9ec9080bdcbc8867a4167"
     },
     "presentation-deck": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/presentation-deck/SKILL.md",
-      "computedHash": "0a6865628ec02c3a19df9a72dd225cc2b1a9748f119a116c9f04ca6d33b87ce5"
+      "computedHash": "09bc874e1849767fb8003373247c4f65ed9051fe19db8030cf02682ddeec34b6"
     },
     "programmatic-seo": {
-      "source": "coreyhaines31/marketingskills",
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
       "sourceType": "github",
       "skillPath": "skills/programmatic-seo/SKILL.md",
-      "computedHash": "0bbdcbacfbe46fd78d774041ee49afd313505bb435b775dc246f4b8e6981d797"
+      "computedHash": "993f24d36453e82963ae4c19b40ac5b4e580ea19a5eeb02f82afb9731f280b72"
     },
     "prototype": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/prototype/SKILL.md",
-      "computedHash": "f246d1f47566481d9207e1aa574bdee5454257d862919a6591283e9af2f57eab"
+      "computedHash": "77681eb9f09521896cf4246247857fd28a8fabdb89de7f865d281e05ba299196"
     },
     "prototype-strategy": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/prototype-strategy/SKILL.md",
-      "computedHash": "dbd62fd2c0e0832128ef7b993360b7254d72866745a90328f58363a3ab57302e"
+      "computedHash": "c867ff1cefff168765e2055a9e878143d1d70babde4c34a38c7de3d328094944"
     },
     "readable-measure": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/readable-measure/SKILL.md",
-      "computedHash": "e9accb0dfffecc61ff8c66894239505b4f2835315078b57a67919af277166ccf"
+      "computedHash": "80e7e3c950b3e94a092c2816baa1ea3e0be4b7fdadd70ddf03dfba27752c9bef"
     },
     "research-repository": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/research-repository/SKILL.md",
-      "computedHash": "26873bcd7cf777a93c47b7f518ee4d1756846f641cb48d1f36557e708a226a21"
+      "computedHash": "84e412e40fd1576ba9fb6c261b969560579ede799d0220dea809acc94709894f"
     },
     "responsive-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/responsive-design/SKILL.md",
-      "computedHash": "ce1a2fefafbac36eeb6f60b4cd1079c5ba7b9976800bb751b25dcb255eab5364"
+      "computedHash": "af203889e9adda3a7961b247a12e71b258d3156caadb79bd5e7ed8af3d9d3a39"
     },
     "review-animations": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/review-animations/SKILL.md",
-      "computedHash": "b9f669af5ae280c19a592a94611520335a81de25c88f225bf60ae4b2d66c8c7c"
+      "computedHash": "afcbbacb346bc1ac4e0098ed90cfe53df4b95abcde752fb4865adc815b6c0636"
+    },
+    "reviews": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/reviews/SKILL.md",
+      "computedHash": "5e80b01aadba863c544b60d1a2cebd89fe9b351071a643344601f3ebf966252f"
     },
     "search-ux": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/search-ux/SKILL.md",
-      "computedHash": "0f598f45cf0ba33e24622c148a49c3a0785e4eefd4dec3b18b5e50ecd26b0bc5"
+      "computedHash": "a805cf99be0c3909fed781dac1b134194ccb5d5f24ada0952dd9a4b2fdba4c4b"
     },
     "seo-audit": {
       "source": "coreyhaines31/marketingskills",
       "sourceType": "github",
       "skillPath": "skills/seo-audit/SKILL.md",
-      "computedHash": "01f9f8a3feb3ea69c6c212d61189c610f96ef2cc363adc27fd314d78254bf6ae"
+      "computedHash": ""
+    },
+    "seo-content": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/seo-content/SKILL.md",
+      "computedHash": "1d7c52d7fcb2f96fb8cef83c96d0967fbc7c6f5988daa63d2ee2fc90454cf000"
     },
     "serial-position-effect": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/serial-position-effect/SKILL.md",
-      "computedHash": "9f2c5afa5e823e42acd985d10d77ffd6f6ca50d34b53869ed8de9da0d16c0025"
+      "computedHash": "ef74f0450b12bddb5f878cfbd74058464a3fedefeccddef32ab59e8a2601b072"
     },
     "service-blueprint": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/service-blueprint/SKILL.md",
-      "computedHash": "d7e9d487ae1322c6fc712d33df9b24c3bebefe73521c06efa008996ebcdb0ed4"
+      "computedHash": "f04a0f1f78b3409159c4c659ff4eea8d1be6ae98356a6b23645a9b8c6a80b371"
+    },
+    "site-audit": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/site-audit/SKILL.md",
+      "computedHash": "d124b5a20e919e5d901bb9e947164fc44707e762f5565bd674d688295276cc39"
+    },
+    "social-content": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/social-content/SKILL.md",
+      "computedHash": "8fd8cc1a956a0963b453c0d95d17a6d1bad01f7e16c085438235f2e8d4ba6aa6"
     },
     "spacing-system": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/spacing-system/SKILL.md",
-      "computedHash": "c92cabb28d763a64dbeb81579433337a5c3592fd665a00550cd91853ed7b9808"
+      "computedHash": "b2b0e0c85bae270f40829ca43b27be5e5518c649abdc47482bb162a1105d12d3"
     },
     "stakeholder-alignment": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ux-strategy/skills/stakeholder-alignment/SKILL.md",
-      "computedHash": "2f715b8b91dde71285eceff14e94e6c06fd3fc56d0adf46beeeb1da5eaecd6dc"
+      "computedHash": "a2131b0c85537ea3f9d2478f767b237901b935be95f8264f9f2079566e1b22f7"
+    },
+    "start-here": {
+      "source": "boringmarketer/boring-marketing-skills",
+      "commit": "bd5aaedab44368d76326d98d488697158b886679",
+      "sourceType": "github",
+      "skillPath": "skills/start-here/SKILL.md",
+      "computedHash": "190256eed2ad01fbb4b57114a047727bc8a77683d8b52dd090cdcb644ea6b140"
     },
     "state-machine": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/state-machine/SKILL.md",
-      "computedHash": "d2b805ae2ebca54350e6f3dcfac3b594497644339b05de74f50740b858cba78b"
+      "computedHash": "e6f7c4cdc7a36599522f8edcde757d07ca1da658181de2b9f32a4223ccad5b62"
     },
     "summarize-interview": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/summarize-interview/SKILL.md",
-      "computedHash": "31625cfb5683cb5ab7e172480b9b61cea088690f5fed2557a4c9c67d686b9b84"
+      "computedHash": "7962e1c1e0631b7a232bed274b382e10c63a40ec1632e2d1e23824fe9d021269"
     },
     "survey-design": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/survey-design/SKILL.md",
-      "computedHash": "396055897bc78cb679d072e3cdea30016f63beac04fbacb4a4e7e67ca14bc48d"
+      "computedHash": "7b9618a2d030573cbc34f56b55aac8ce1871507900f473bb4c163793820042e2"
     },
     "systematic-debugging": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "computedHash": "a2750dfbaed1690da73b120254892c4f926b4576cb82eb16fc877783941fe39b"
+      "computedHash": "8dc186c086fecc59d5011ad462c27f6b0460d785e80734ef27620f64073d9a31"
     },
     "team-workflow": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/team-workflow/SKILL.md",
-      "computedHash": "cc0254283071824ce3da025927a5a88f9811b57e64f2fd244ec570661ef5b6f3"
+      "computedHash": "978c703646852d6e0d37d9526ef7c7d4e4c574769770bef80636231fa6458458"
     },
     "teslers-law": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/teslers-law/SKILL.md",
-      "computedHash": "3ab2ed016b4345d93cbce62324d0c9a06366a0892eec93b3ff38e65f216209b6"
+      "computedHash": "92f3d3dad3cb13baeda90fd47538775211682d8096a67c558ce832a8bfb334cb"
     },
     "test-scenario": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/test-scenario/SKILL.md",
-      "computedHash": "37403979c1d07567a719ec39063eaa54c2a2f7ba4858a07c3a36d23e14b30687"
+      "computedHash": "79e2f543e30230646516cf15bbd19543d91825d09ae00b5bebdf0e155384739b"
     },
     "theming-system": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-systems/skills/theming-system/SKILL.md",
-      "computedHash": "20d34b6e083002dde59b2f5e36d50d62588291f6c918ee8e52e8f1de1e4cae98"
+      "computedHash": "50c18972e2f751ba480254c8032fd27679071d69b2873fd2223c7f53ad2a2f68"
     },
     "typography-scale": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/typography-scale/SKILL.md",
-      "computedHash": "69390c6eca11f4318f2fc8130ff1d39ff24b504057458c8ddc3072725bdc14f5"
+      "computedHash": "61f0458e6a23207bdb10aba692c54532493093ca2f88f76093de0c897855cc63"
     },
     "usability-test-plan": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/usability-test-plan/SKILL.md",
-      "computedHash": "05d26205edfa7d8f710b0fcc9f07f633b78749de5658184eacf0101ecaa90b9d"
+      "computedHash": "cf41462df1db3509f3a6a8a8218472a95ffd43edd887e96596621dbf34bfe875"
     },
     "user-flow-diagram": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/user-flow-diagram/SKILL.md",
-      "computedHash": "276d6953aa1c5e4d22909342e2dea831f03cea08f4fc3678700e1d5f3ec759e3"
+      "computedHash": "b16eddb74cc548e817faf46c241f2ceb29bccf38c15fdbc9c55131d672c571a6"
     },
     "user-persona": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-research/skills/user-persona/SKILL.md",
-      "computedHash": "19e0434971113a795d4c9601610d297fffe472fb6800d64497e64557e225ccd8"
+      "computedHash": "08a1b2d8b029364e6439ccc1ae21a908bd2d114b458f127bd749cc4c5aa07f21"
     },
     "ux-audit": {
       "source": "jezweb/claude-skills",
       "sourceType": "github",
       "skillPath": "plugins/dev-tools/skills/ux-audit/SKILL.md",
-      "computedHash": "154f60e2331a26d5776dec0254342f0a516ce8b3deb7fec094d1c33d3069e22a"
+      "computedHash": ""
     },
     "ux-writing": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "designer-toolkit/skills/ux-writing/SKILL.md",
-      "computedHash": "20de2e3d938f48bb640871ff38213374dd8dc61c11b8b2f43ddff690a404f426"
+      "computedHash": "31631bd17b5aa86221d1a58a2a08b0005f663b329b73295c3086a829bce15f99"
     },
     "ux-writing-content-design": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "6bcb124474ac0bc21ee63513ddc6b072d39ff6318ee8d4392b10d193626e49fe",
+      "computedHash": "90bb42494e2bcec3b467ee0db869172a4016b6a8dcaa79929df8221485e772e2",
       "wellKnownDigest": "sha256:1c4b15066f9c431552f35d51b6ac1a61d86b06ced12a7b200fe5551c5230f10a"
     },
     "variant": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "32e6e3e6968d7b9e2106cb0ef59c61c1eb826de188733036b359b4166dadbacb",
+      "computedHash": "2406787336bbd3abc14221db85620dd6d78225c7d4e220b252cb968af3415d8d",
       "wellKnownDigest": "sha256:ded62bf97dd1e5695a01432b9795b0b5f4ec2393aca7c75856d21832a3464712"
     },
     "verification-before-completion": {
       "source": "obra/superpowers",
       "sourceType": "github",
       "skillPath": "skills/verification-before-completion/SKILL.md",
-      "computedHash": "b529822bdac4b197b180fe12225cff86b930b65910435103c10622df7f041651"
+      "computedHash": "09b0e3a4689c1c38a3b8fc6ef57a1d4165aa33c0013d546dbde9dd348941a319"
     },
     "version-control-strategy": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "design-ops/skills/version-control-strategy/SKILL.md",
-      "computedHash": "7560d53eb71a23a715ef430936f42690c68eabf12e8c1476b0a31e8f8105b2b0"
+      "computedHash": "4cf88e6a76ed4bedede0a0df4c8a9e8980c0d5dc958aaea75368de7b6865f67c"
     },
     "visual-hierarchy": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/visual-hierarchy/SKILL.md",
-      "computedHash": "82681317a11c4a286658bd740be38c90481fe2ec3220ea7c983b223e1b231629"
+      "computedHash": "587a321ecba609102957251f39bd4cc1ddfcbce551466a589c14f9f0898156f6"
     },
     "von-restorff-effect": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "ui-design/skills/von-restorff-effect/SKILL.md",
-      "computedHash": "a36e65d0b678f259e37f835dd3704736578c4760520c57142295c7bdd7dce1a7"
+      "computedHash": "5e5a54f19f8285cffafbd17933aaafeaf379c33a941aedd8f175e75f20d290e0"
     },
     "web-design-engineer": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "e8bcd7e7ee48e5c3729f356086c1064f429f0872de36726763db31488998dc84",
+      "computedHash": "e68c5f5a668d2adb285665a100e4fe512ef96f41418718ad7cd1e20faef0a2ec",
       "wellKnownDigest": "sha256:39b8205284fc55b8eba0e30f26fa9a4617b5e0e9ce7cf9fd896a1784f99d9d5a"
     },
     "webapp-testing": {
       "source": "skills.sh",
       "sourceUrl": "https://skills.sh/p/3FEe8Eek96GpORAw",
       "sourceType": "well-known",
-      "computedHash": "80510fcad2fa45930157ccb0ca2d25f0f7ba277b64e2316f827a594ea32eef53",
+      "computedHash": "5f301481a6963f16b894f082f9db2ef775ada9669d2762b3018cfced95f836d5",
       "wellKnownDigest": "sha256:bb1fd46f6ad8732123c2fbb22ee598d11896d2b063533c2b15156f8ccf5b5d68"
     },
     "wireframe-spec": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "prototyping-testing/skills/wireframe-spec/SKILL.md",
-      "computedHash": "24b80fc2bfd1afd461bb10498128bba4b15acfc8796da79fe357d90cbdaec0c6"
+      "computedHash": "1ea6a01aede70b9fd177e8a4241bc923da1663c589e9b6f2ea37712b6644ea23"
     },
     "write-swift": {
       "source": "emilkowalski/skill",
       "sourceType": "github",
       "skillPath": "skills/write-swift/SKILL.md",
-      "computedHash": "ccbb74cac81765fcf2912ceba8d188fddbd75393ecb808aa1a4f6f58d9c2c828"
+      "computedHash": "3f73dcb8946e73c22bdc1fdcbaed2799ef82af88dc34f09807cd71629dec93fa"
     },
     "zeigarnik-effect": {
       "source": "owl-listener/designer-skills",
       "sourceType": "github",
       "skillPath": "interaction-design/skills/zeigarnik-effect/SKILL.md",
-      "computedHash": "7b80f3ef038b7e9b6a1e2beac7bb1b5e3896ec94aa817ad24d5eb8eba3517a43"
+      "computedHash": "f0e08b7bead7ed7e1059fdf3f47df9b57dbb16a826686bf60b2ee5cf293ba685"
     }
   }
 }

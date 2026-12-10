@@ -1,0 +1,382 @@
+{
+  "tool": "site-audit crawl_audit.py 1.0.0",
+  "generated_at": "2026-11-30T06:50:59+00:00",
+  "mode": "quick",
+  "target": "https://www.formpack.online/",
+  "final_url": "https://www.formpack.online/",
+  "user_agent": "Mozilla/5.0 (compatible; BoringSiteAudit/1.0.0; technical SEO audit; +https://github.com/boringmarketer/boring-marketing-skills)",
+  "limits": {
+    "max_pages": 20,
+    "concurrency": 4,
+    "delay_s": 0.25,
+    "max_minutes": 4.0
+  },
+  "crawl": {
+    "pages_fetched": 1,
+    "html_pages": 0,
+    "indexable_pages": 0,
+    "key_pages": [],
+    "statuses": {
+      "0": 1
+    },
+    "depths": {},
+    "truncated": false,
+    "frontier_left": 0,
+    "skipped_by_robots": 0,
+    "link_checks": 0,
+    "requests": 12,
+    "duration_s": 2.8
+  },
+  "site": {
+    "robots": {
+      "url": "https://www.formpack.online/robots.txt",
+      "status": 0,
+      "final_url": "https://www.formpack.online/robots.txt",
+      "error": "network error: [Errno -3] Temporary failure in name resolution",
+      "bytes": 0,
+      "state": "unreachable",
+      "over_google_limit": false,
+      "sitemaps_declared": [],
+      "groups": 0,
+      "invalid_lines": 0,
+      "content_signals": [],
+      "cloudflare_managed_block": false,
+      "text": null
+    },
+    "start_url": "https://www.formpack.online/",
+    "final_url": "https://www.formpack.online/",
+    "server_hints": [],
+    "sitemap": {
+      "state": "unknown",
+      "declared_in_robots": false,
+      "files": [
+        {
+          "url": "https://www.formpack.online/sitemap.xml",
+          "status": 0,
+          "declared": false,
+          "error": "network error: [Errno -3] Temporary failure in name resolution",
+          "kind": null,
+          "url_count": 0,
+          "lastmod_share": null,
+          "errors": []
+        },
+        {
+          "url": "https://www.formpack.online/sitemap_index.xml",
+          "status": 0,
+          "declared": false,
+          "error": "network error: [Errno -3] Temporary failure in name resolution",
+          "kind": null,
+          "url_count": 0,
+          "lastmod_share": null,
+          "errors": []
+        }
+      ],
+      "files_not_read": 0,
+      "url_count": 0,
+      "urls_stored": 0,
+      "truncated": false,
+      "lastmod_share": null,
+      "future_lastmod": 0,
+      "other_host_urls": 0,
+      "http_urls_on_https": 0
+    },
+    "host_variants": [
+      {
+        "url": "http://formpack.online/",
+        "status": 0,
+        "final_url": "http://formpack.online/",
+        "hops": 0,
+        "reaches_main": false,
+        "error": "network error: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "url": "https://formpack.online/",
+        "status": 0,
+        "final_url": "https://formpack.online/",
+        "hops": 0,
+        "reaches_main": false,
+        "error": "network error: [Errno -3] Temporary failure in name resolution"
+      },
+      {
+        "url": "http://www.formpack.online/",
+        "status": 0,
+        "final_url": "http://www.formpack.online/",
+        "hops": 0,
+        "reaches_main": false,
+        "error": "network error: [Errno -3] Temporary failure in name resolution"
+      }
+    ],
+    "soft_404": {
+      "status": 0,
+      "final_url": "https://www.formpack.online/8z4xnks7nune-page-that-should-not-exist",
+      "soft_404": false
+    },
+    "ai_files": {
+      "llms.txt": {
+        "state": "unknown",
+        "status": 0
+      },
+      "llms-full.txt": {
+        "state": "unknown",
+        "status": 0
+      },
+      "ai.txt": {
+        "state": "unknown",
+        "status": 0
+      }
+    },
+    "ai_crawlers": {},
+    "ai_crawlers_note": "robots.txt could not be read, so crawler rules are unknown.",
+    "edge_check": {
+      "url": "https://www.formpack.online/",
+      "browser": {
+        "status": 0,
+        "challenge": null,
+        "bytes": 0,
+        "error": "network error: [Errno -3] Temporary failure in name resolution"
+      },
+      "bots": {},
+      "verdict": "unknown",
+      "why": "The homepage didn't answer a normal browser request cleanly (status 0), so a crawler comparison would prove nothing."
+    },
+    "js_rendering": {
+      "shell_pages": 0,
+      "rendered_pages": 0
+    },
+    "content_signals": {
+      "articles": 0
+    }
+  },
+  "cwv": {
+    "source": null,
+    "pages": [
+      {
+        "url": "https://www.formpack.online/",
+        "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+      }
+    ],
+    "notes": []
+  },
+  "findings": [
+    {
+      "id": "homepage_unreachable",
+      "category": "indexing",
+      "severity": "critical",
+      "title": "The homepage doesn't load for crawlers",
+      "count": 1,
+      "key_pages_affected": 1,
+      "examples": [
+        {
+          "url": "https://www.formpack.online/",
+          "detail": "status 0, network error: [Errno -3] Temporary failure in name resolution"
+        }
+      ],
+      "urls": [
+        "https://www.formpack.online/"
+      ],
+      "observation": "The homepage answered status none (network error: [Errno -3] Temporary failure in name resolution) to this crawler.",
+      "fix": "Find out why the server refuses or errors (hosting, firewall, an expired domain) and fix that first; nothing else matters until it loads.",
+      "effort": "depends",
+      "confidence": "observed",
+      "rank_score": 150.0
+    },
+    {
+      "id": "robots_unreachable",
+      "category": "indexing",
+      "severity": "critical",
+      "title": "robots.txt returns an error",
+      "count": 1,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "https://www.formpack.online/robots.txt",
+          "detail": "status 0, network error: [Errno -3] Temporary failure in name resolution"
+        }
+      ],
+      "urls": [
+        "https://www.formpack.online/robots.txt"
+      ],
+      "observation": "robots.txt answered nothing (unreachable). Google stops crawling a site while robots.txt returns server errors.",
+      "fix": "Make /robots.txt return 200 with plain text (or a clean 404). Server errors on robots.txt make Google pause crawling.",
+      "effort": "under an hour",
+      "confidence": "observed",
+      "rank_score": 100.0
+    },
+    {
+      "id": "host_variants",
+      "category": "indexing",
+      "severity": "high",
+      "title": "Other versions of the domain don't redirect to the main one",
+      "count": 3,
+      "key_pages_affected": 0,
+      "examples": [
+        {
+          "url": "http://formpack.online/",
+          "detail": "status 0, ends at http://formpack.online/"
+        },
+        {
+          "url": "https://formpack.online/",
+          "detail": "status 0, ends at https://formpack.online/"
+        },
+        {
+          "url": "http://www.formpack.online/",
+          "detail": "status 0, ends at http://www.formpack.online/"
+        }
+      ],
+      "urls": [
+        "http://formpack.online/",
+        "https://formpack.online/",
+        "http://www.formpack.online/"
+      ],
+      "observation": "3 other address(es) for the site don't redirect to https://www.formpack.online/ (for example http://formpack.online/ ends at http://formpack.online/ with status 0).",
+      "fix": "Pick one address (https, with or without www) and 301-redirect the other three versions to it in one hop.",
+      "effort": "under an hour",
+      "confidence": "observed",
+      "rank_score": 59.1
+    }
+  ],
+  "checked_and_fine": [
+    {
+      "id": "not_https",
+      "what": "the site is served over HTTPS"
+    },
+    {
+      "id": "noindex_key_pages",
+      "what": "no key page carries noindex"
+    },
+    {
+      "id": "canonical_conflict",
+      "what": "no page declares conflicting canonicals"
+    },
+    {
+      "id": "canonical_to_bad_target",
+      "what": "canonical targets that were checked return 200"
+    },
+    {
+      "id": "canonical_missing",
+      "what": "every indexable page declares a canonical"
+    },
+    {
+      "id": "soft_404",
+      "what": "a made-up address answered 0"
+    },
+    {
+      "id": "broken_internal_links",
+      "what": "0 internal link targets checked, none broken"
+    },
+    {
+      "id": "server_errors",
+      "what": "no server errors"
+    },
+    {
+      "id": "redirect_chains",
+      "what": "no multi-hop redirects among internal URLs"
+    },
+    {
+      "id": "js_rendered_content",
+      "what": "pages send their text in the HTML"
+    },
+    {
+      "id": "title_missing",
+      "what": "all 0 indexable pages have a title"
+    },
+    {
+      "id": "title_duplicate",
+      "what": "titles are unique"
+    },
+    {
+      "id": "description_missing",
+      "what": "every indexable page has a meta description"
+    },
+    {
+      "id": "h1_missing",
+      "what": "every page with text has an H1"
+    },
+    {
+      "id": "viewport_missing",
+      "what": "every page sets a mobile viewport"
+    },
+    {
+      "id": "images_missing_alt",
+      "what": "images carry alt attributes"
+    },
+    {
+      "id": "anchor_text",
+      "what": "internal links have descriptive text"
+    },
+    {
+      "id": "thin_content",
+      "what": "0 pages with text all have 300+ words"
+    },
+    {
+      "id": "duplicate_content",
+      "what": "no two indexable pages have identical main text"
+    },
+    {
+      "id": "near_duplicate_content",
+      "what": "no near-copy page pairs"
+    },
+    {
+      "id": "schema_parse_errors",
+      "what": "structured data parses"
+    },
+    {
+      "id": "mixed_content",
+      "what": "no http:// resources on https pages"
+    },
+    {
+      "id": "social_tags_missing",
+      "what": "key pages carry Open Graph tags"
+    }
+  ],
+  "not_checked": [
+    {
+      "what": "AI crawler access at the CDN",
+      "why": "The homepage didn't answer a normal browser request cleanly (status 0), so a crawler comparison would prove nothing."
+    },
+    {
+      "what": "sitemap",
+      "why": "the sitemap address didn't answer (server error or timeout)"
+    },
+    {
+      "what": "1 page(s)",
+      "why": "no answer to this crawler (network error: [Errno -3] Temporary failure in name resolution), so their content was not checked"
+    }
+  ],
+  "checks_run": [
+    "anchor_text",
+    "broken_internal_links",
+    "canonical_conflict",
+    "canonical_elsewhere",
+    "canonical_missing",
+    "canonical_to_bad_target",
+    "deep_pages",
+    "description_missing",
+    "duplicate_content",
+    "h1_missing",
+    "homepage_unreachable",
+    "host_variants",
+    "hsts_missing",
+    "images_missing_alt",
+    "js_rendered_content",
+    "llms_txt_missing",
+    "mixed_content",
+    "near_duplicate_content",
+    "noindex_key_pages",
+    "noindex_pages",
+    "not_https",
+    "org_schema_missing",
+    "redirect_chains",
+    "robots_blocks_google",
+    "robots_unreachable",
+    "schema_parse_errors",
+    "server_errors",
+    "social_tags_missing",
+    "soft_404",
+    "thin_content",
+    "title_duplicate",
+    "title_missing",
+    "viewport_missing"
+  ],
+  "notes": []
+}

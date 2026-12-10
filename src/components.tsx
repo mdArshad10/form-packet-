@@ -96,14 +96,8 @@ export function AppShell() {
             <Link to="/quick-tools" activeProps={{ "data-active": true }}>
               {t("nav.compress")}
             </Link>
-            <Link to="/presets" activeProps={{ "data-active": true }}>
-              {t("nav.presets")}
-            </Link>
             <Link to="/prepare" activeProps={{ "data-active": true }}>
               {t("nav.prepare")}
-            </Link>
-            <Link to="/guides" activeProps={{ "data-active": true }}>
-              {t("nav.guides")}
             </Link>
           </nav>
 
@@ -142,25 +136,11 @@ export function AppShell() {
               {t("nav.compress")}
             </Link>
             <Link
-              to="/presets"
-              activeProps={{ "data-active": true }}
-              onClick={() => setMenuOpen(false)}
-            >
-              {t("nav.presets")}
-            </Link>
-            <Link
               to="/prepare"
               activeProps={{ "data-active": true }}
               onClick={() => setMenuOpen(false)}
             >
               {t("nav.prepare")}
-            </Link>
-            <Link
-              to="/guides"
-              activeProps={{ "data-active": true }}
-              onClick={() => setMenuOpen(false)}
-            >
-              {t("nav.mobileGuides")}
             </Link>
             <LanguageSwitcher className="mobile-language" />
           </nav>
@@ -226,12 +206,10 @@ export function SiteFooter() {
           <Link to="/fix">{t("footer.fix")}</Link>
           <Link to="/batch">{t("footer.batch")}</Link>
           <Link to="/file-checker">{t("footer.checker")}</Link>
-          <Link to="/presets">{t("footer.presets")}</Link>
         </nav>
 
         <nav className="footer-group" aria-label={t("footer.learn")}>
           <h2 className="footer-heading">{t("footer.learn")}</h2>
-          <Link to="/guides">{t("footer.guides")}</Link>
           <Link to="/about">{t("footer.about")}</Link>
           <Link to="/editorial">{t("footer.editorial")}</Link>
           <Link to="/contact">{t("footer.contact")}</Link>
